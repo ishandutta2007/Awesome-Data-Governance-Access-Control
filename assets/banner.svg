@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131c3a"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (behind text) -->
+  <circle cx="220" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Governance Flow Lines (subtle, behind foreground text) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 60 265 Q 300 220, 600 265 T 1140 265" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 350 95, 650 55 T 1140 55" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Shield / Lock Icon (left) -->
+  <g transform="translate(80, 108)">
+    <path d="M45 0 L90 18 L90 54 C90 82 68 102 45 112 C22 102 0 82 0 54 L0 18 Z" fill="#1e293b" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <circle cx="45" cy="52" r="14" fill="none" stroke="#38bdf8" stroke-width="2.5">
+      <animate attributeName="r" values="14;17;14" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="38" y="47" width="14" height="12" rx="2" fill="#38bdf8"/>
+    <path d="M41 47 V43 A4 4 0 0 1 49 43 V47" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="205" y="132" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Data Governance &amp; Access Control
+    </text>
+    <text x="205" y="172" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for RBAC/ABAC, Masking, Lakehouse Catalogs &amp; PII
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(205, 198)">
+      <rect x="0" y="0" width="140" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="70" y="20" font-size="12.5" font-weight="600" fill="#38bdf8" text-anchor="middle">RBAC / ABAC / ReBAC</text>
+
+      <rect x="152" y="0" width="148" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="226" y="20" font-size="12.5" font-weight="600" fill="#818cf8" text-anchor="middle">Lakehouse Catalogs</text>
+
+      <rect x="312" y="0" width="140" height="30" rx="15" fill="#1e293b" stroke="#c084fc" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="382" y="20" font-size="12.5" font-weight="600" fill="#c084fc" text-anchor="middle">PII &amp; Data Masking</text>
+
+      <rect x="464" y="0" width="128" height="30" rx="15" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.6"/>
+      <text x="528" y="20" font-size="12.5" font-weight="600" fill="#34d399" text-anchor="middle">Policy-as-Code</text>
+    </g>
+  </g>
+</svg>
