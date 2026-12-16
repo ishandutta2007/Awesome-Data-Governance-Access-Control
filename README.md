@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Data Governance (Unity Catalog)](https://databricks.com)**  
-
-  Unified governance solution for data and AI providing centralized RBAC/ABAC permissions, dynamic row/column filtering, automated column-level lineage, and audit logging across clouds.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data security and dynamic access control platform automating attribute-based policies (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and security platform (founded by the creators of Apache Ranger) extending unified fine-grained access control, encryption, and PII masking across multi-cloud data estates.
-
-
-
-- **[Collibra](https://collibra.com)**  
-
-  Enterprise Data Intelligence Cloud uniting data cataloging, regulatory data governance, privacy risk management, data quality, and end-to-end lineage.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata and governance platform combining programmatic tag-based policies, automated lineage, business glossaries, and collaborative data stewardship.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  Enterprise data intelligence and catalog platform pairing behavioral query governance, stewardship workflows, and policy enforcement with self-service data discovery.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, data minimization, and privacy regulation compliance.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise Trust Intelligence platform covering privacy automation, consent management, data subject access requests (DSAR), AI governance, and third-party risk.
-
-
-
-- **[Secoda](https://secoda.co)**  
-
-  All-in-one AI-powered data governance, catalog, lineage, and documentation workspace designed for rapid policy enforcement across modern cloud warehouses.
-
-
-
-- **[Okera (Acquired by Databricks)](https://databricks.com)**  
-
-  Universal data authorization and fine-grained policy enforcement pioneer whose isolation and attribute-based access capabilities now power Databricks Unity Catalog.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Valuation / Revenue |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Data Governance (Unity Catalog)](https://databricks.com)** | Unified governance solution for data and AI providing centralized RBAC/ABAC permissions, dynamic row/column filtering, automated column-level lineage, and audit logging across clouds. | Included free with Premium/Enterprise workspaces (compute from ~$0.07–$0.55/DBU) | 14-day free trial (DBU charges waived; cloud infra billed) + free Community Edition (learning only) | $190B valuation / $7B+ revenue run-rate |
+| **[Collibra](https://collibra.com)** | Enterprise Data Intelligence Cloud uniting data cataloging, regulatory data governance, privacy risk management, data quality, and end-to-end lineage. | $170,000/yr (AWS Marketplace base 12-mo commitment) | No free tier or self-serve trial; guided PoC via sales | $5.25B valuation / ~$350M est. ARR |
+| **[OneTrust](https://onetrust.com)** | Enterprise Trust Intelligence platform covering privacy automation, consent management, data subject access requests (DSAR), AI governance, and third-party risk. | $10,000/yr (baseline minimum; mid-market $40K–$120K/yr) | No free tier or self-serve trial; guided sandbox/trial via sales | $4.5B valuation / ~$500M–$550M+ est. ARR |
+| **[Alation](https://alation.com)** | Enterprise data intelligence and catalog platform pairing behavioral query governance, stewardship workflows, and policy enforcement with self-service data discovery. | $60,000/yr (cloud marketplace base; median ~$141K/yr) | No free tier or self-serve trial; guided PoC via sales | $1.7B valuation / $50M+ est. ARR |
+| **[BigID](https://bigid.com)** | AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, data minimization, and privacy regulation compliance. | $25,000/yr (entry-level; AWS Marketplace base ~$175K/yr) | No free tier or self-serve trial; custom PoC & risk assessment via sales | $1B+ valuation / ~$100M ARR |
+| **[Immuta](https://immuta.com)** | Cloud data security and dynamic access control platform automating attribute-based policies (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift. | ~$25,000+/yr (enterprise quote-based; scales by policy owners & connectors) | No free tier; free trial / PoC available via sales or AWS/Azure Marketplace | $1B valuation / ~$25M–$100M est. ARR |
+| **[Atlan](https://atlan.com)** | Active metadata and governance platform combining programmatic tag-based policies, automated lineage, business glossaries, and collaborative data stewardship. | $120,000/yr (marketplace base; mid-market $50K–$150K+/yr) | No free tier or self-serve trial; guided sandbox/PoC via sales | $750M valuation / ~$10M+ ARR |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and security platform (founded by the creators of Apache Ranger) extending unified fine-grained access control, encryption, and PII masking across multi-cloud data estates. | ~$25,000+/yr (quote-based; private offers via AWS Marketplace) | No free tier; free trial / PoC available via sales | ~$67.3M funding / ~$22M–$38M est. ARR |
+| **[Okera (Acquired by Databricks)](https://databricks.com)** | Universal data authorization and fine-grained policy enforcement pioneer whose isolation and attribute-based access capabilities now power Databricks Unity Catalog. | Bundled into Databricks Unity Catalog (no standalone pricing) | 14-day free trial via Databricks Premium/Enterprise workspace | ~$100M pre-acquisition valuation (acquired by Databricks in 2023) |
+| **[Secoda](https://secoda.co)** | All-in-one AI-powered data governance, catalog, lineage, and documentation workspace designed for rapid policy enforcement across modern cloud warehouses. | ~$50–$99/mo (historical starter); ~$35,000/yr median contract | 14-day free trial (core cataloging, lineage, and AI workflows) | $16.3M funding (acquired by Atlassian in Dec 2025) |
 
 
 
